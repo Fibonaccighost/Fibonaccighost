@@ -1,4 +1,4 @@
-![Rahul: I let AI build the systems.](assets/banner.png)
+![Rahul: I use AI to build systems, not to solve problems.](assets/banner.png)
 
 # Hi, I'm Rahul 👋
 
